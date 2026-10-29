@@ -8,7 +8,7 @@
     "url": "https://github.com/Gadriel-ai/gadriel-copilot-plugin",
     "source": "github"
   },
-  "version": "1.7.0",
+  "version": "1.7.1",
   "packages": [
     {
       "registryType": "npm",
