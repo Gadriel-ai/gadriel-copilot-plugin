@@ -3,7 +3,7 @@
   "name": "io.github.Gadriel-ai/gadriel",
   "description": "AI Security Harness: SAST, secrets, deps, containers, config & OWASP LLM. Scans locally.",
   "title": "Gadriel AI Security Harness",
-  "websiteUrl": "https://gadriel.ai",
+  "websiteUrl": "https://gadriel.ai/code-security",
   "repository": {
     "url": "https://github.com/Gadriel-ai/gadriel-copilot-plugin",
     "source": "github"

@@ -6,7 +6,9 @@ prompt injection and the OWASP LLM Top 10 — 3,000+ rules, scanned on your
 machine. Gadriel plugs into Copilot as an [MCP](https://modelcontextprotocol.io)
 server plus repository instructions, prompts, and reviewer agents.
 
-Part of the [Gadriel](https://gadriel.ai) AI Security Harness, alongside
+**[Product Overview](https://gadriel.ai/code-security)** · **[Documentation](https://gadriel.ai/docs)** · **[MCP Tools Reference](https://gadriel.ai/docs/gca/mcp-tools-reference.html)** · **[SAST Benchmarks](https://gadriel.ai/blog/gadriel-vs-semgrep.html)**
+
+Part of the [Gadriel](https://gadriel.ai) [AI Security Harness](https://gadriel.ai/code-security), alongside
 [VS Code](https://marketplace.visualstudio.com/items?itemName=Gadriel.gadriel-security-harness),
 [Claude Code](https://github.com/Gadriel-ai/gadriel-claude-plugin),
 [Codex](https://github.com/Gadriel-ai/gadriel-codex-plugin), and
